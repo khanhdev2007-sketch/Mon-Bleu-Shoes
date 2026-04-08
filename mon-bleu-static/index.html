@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mon Bleu Shoes – Thoải mái từng bước chân</title>
+    <meta
+      name="description"
+      content="Mon Bleu Shoes – Thương hiệu giày dép Việt Nam. Thiết kế đề cao sự êm ái, kết hợp nét thanh lịch của Pháp và sự ấm áp gần gũi của người Việt."
+    />
+    <meta property="og:title" content="Mon Bleu Shoes" />
+    <meta
+      property="og:description"
+      content="Thoải mái từng bước chân – Giày dép thủ công Việt Nam."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===== HEADER ===== -->
+    <header id="header">
+      <div class="container">
+        <div class="header-inner">
+          <!-- Logo -->
+          <a href="#home" class="logo">
+            <img src="assets/logo.png" alt="Mon Bleu Logo" class="logo-img" />
+            <span class="logo-text">Mon Bleu<span>.</span></span>
+          </a>
+
+          <!-- Desktop Nav -->
+          <nav class="nav-desktop">
+            <a href="#home">Trang chủ</a>
+            <a href="#about">Giới thiệu</a>
+            <a href="#products">Sản phẩm</a>
+            <a href="#contact">Liên hệ</a>
+          </nav>
+
+          <!-- Cart Button -->
+          <div class="header-actions">
+            <button class="btn btn-outline btn-cart">Giỏ hàng (0)</button>
+          </div>
+
+          <!-- Hamburger -->
+          <button class="btn-hamburger" id="btn-hamburger" aria-label="Menu">
+            <svg
+              id="icon-menu"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <line x1="4" y1="6" x2="20" y2="6" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="18" x2="20" y2="18" />
+            </svg>
+            <svg
+              id="icon-close"
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              style="display: none"
+            >
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Nav -->
+      <nav class="nav-mobile" id="nav-mobile">
+        <a href="#home">Trang chủ</a>
+        <a href="#about">Giới thiệu</a>
+        <a href="#products">Sản phẩm</a>
+        <a href="#contact">Liên hệ</a>
+      </nav>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="home">
+      <div id="hero">
+        <div class="container">
+          <div class="hero-inner">
+            <!-- Text Content -->
+            <div class="hero-content">
+              <div class="hero-badge fade-up">
+                <span class="dot"></span>
+                <span>Bộ Sưu Tập Mới Nhất</span>
+              </div>
+
+              <h1 class="hero-title fade-up delay-1">
+                Thoải mái<br />
+                <span class="italic">từng bước chân</span>
+              </h1>
+
+              <p class="hero-subtitle fade-up delay-2">
+                Thiết kế đề cao sự êm ái, kết hợp hài hòa giữa nét thanh lịch
+                của Pháp và sự ấm áp gần gũi của người Việt. Mang Mon Bleu là
+                mang cảm giác dạo bước trong một buổi chiều đầy nắng.
+              </p>
+
+              <div class="hero-actions fade-up delay-3">
+                <a href="#products" class="btn btn-primary">
+                  Khám phá ngay
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <line x1="5" y1="12" x2="19" y2="12" />
+                    <polyline points="12 5 19 12 12 19" />
+                  </svg>
+                </a>
+                <a href="#products" class="btn btn-outline">Xem bộ sưu tập</a>
+              </div>
+            </div>
+
+            <!-- Image -->
+            <div class="hero-image-wrap fade-scale delay-2">
+              <div class="hero-image-card">
+                <img
+                  src="assets/hero.png"
+                  alt="Mon Bleu Shoes – Bộ sưu tập giày dép"
+                />
+              </div>
+              <div class="hero-blob-1"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about">
+      <div class="container">
+        <div class="about-inner">
+          <!-- Text -->
+          <div class="about-content">
+            <h2 class="section-title fade-up">
+              Câu chuyện <span class="italic">của chúng tôi</span>
+            </h2>
+            <div class="divider fade-up delay-1"></div>
+            <p class="about-text fade-up delay-2">
+              Mon Bleu ra đời từ khát khao mang đến những đôi giày không chỉ đẹp
+              mắt mà còn thực sự thấu hiểu bàn chân bạn. Chúng tôi tin rằng sự
+              tự tin bắt nguồn từ cảm giác thoải mái.
+            </p>
+            <p class="about-text fade-up delay-3">
+              Mỗi sản phẩm đều được chế tác thủ công tỉ mỉ bởi những người thợ
+              lành nghề Việt Nam, sử dụng chất liệu mềm mại, thân thiện với môi
+              trường, thiết kế ôm form tinh tế để nâng niu từng nhịp bước của
+              bạn.
+            </p>
+          </div>
+
+          <!-- Image -->
+          <div class="about-image-wrap fade-left">
+            <div class="about-image-card">
+              <img src="assets/about.png" alt="Nghệ nhân thủ công Mon Bleu" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRODUCTS SECTION ===== -->
+    <section id="products">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title fade-up">
+            Sản phẩm <span class="italic">nổi bật</span>
+          </h2>
+          <p class="section-subtitle fade-up delay-1">
+            Những thiết kế được yêu thích nhất, sinh ra để nâng niu từng nhịp
+            bước của bạn mỗi ngày.
+          </p>
+        </div>
+
+        <div class="products-grid">
+          <!-- Product 1 -->
+          <article class="product-card fade-up">
+            <div class="product-image-wrap">
+              <img src="assets/anhr/1121 (2).jpg" alt="Sandal Mùa Hè Xanh" class="product-img" />
+              <span class="product-badge badge">Sandal</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <p class="product-name">[ NEW ] Giày sandals cao gót mũi tròn qua mảnh BST SUMMER 2025 [ TĂNG THÊM 1 SIZE ]</p>
+                <p class="product-price">379.000đ</p>
+              </div>
+              <div class="color-dots">
+                <button class="color-dot" data-filter="none" data-image="assets/anhr/1121 (2).jpg" title="Nâu" style="background:#7B4A50"></button>
+                <button class="color-dot"  data-image="assets/anhr/1121.jpg" title="Đen" style="background:#0A0E0F"></button>
+                <button class="color-dot" data-image="assets/anhr/1121 (3).jpg" title="Nâu đậm" style="background:#6D5857"></button>
+                <button class="color-dot" data-image="assets/anhr/1121 (4).jpg" title="Kem nude" style="background:#F0D7C3"></button>
+                <span class="color-label">Chọn màu mà bạn thích</span>
+              </div>
+              <button class="btn-product">Xem thêm</button>
+              <div class="product-detail-panel">
+                <div class="detail-card-grid">
+                  <button type="button" class="detail-card detail-card-option active" data-link="https://vt.tiktok.com/ZS98K6rGsJte2-BQ5C8/">
+                    <span>
+                      <span class="detail-card-title">Tiktok</span>
+                      <span class="detail-card-subtitle">Chọn xong nhấn "Mua ngay"</span>
+                    </span>
+                    <span class="detail-card-icon">✓</span>
+                  </button>
+                  <button type="button" class="detail-card detail-card-option" data-link="https://vn.shp.ee/c9pNu5Va">
+                    <span>
+                      <span class="detail-card-title">Shoppe</span>
+                      <span class="detail-card-subtitle">Chọn xong nhấn "Mua ngay"</span>
+                    </span>
+                    <span class="detail-card-icon">✓</span>
+                  </button>
+                  <a href="https://monbleushoes.vn/sandal-mua-he-xanh" class="detail-card detail-card-buy btn btn-primary" target="_blank" rel="noreferrer">Mua ngay</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article class="product-card fade-up delay-1">
+            <div class="product-image-wrap">
+              <img src="assets/product-2.png" alt="Giày Thể Thao Mon Pastel" class="product-img" />
+              <span class="product-badge badge">Sneaker</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <p class="product-name">Giày Thể Thao Mon Pastel</p>
+                <p class="product-price">720.000đ</p>
+              </div>
+              <div class="color-dots">
+                <button class="color-dot" data-filter="none" data-image="assets/product-2-1.png" title="Tự nhiên" style="background:#E8DDD0"></button>
+                <button class="color-dot" data-filter="hue-rotate(180deg) saturate(0.85)" data-image="assets/product-2-2.png" title="Xanh pastel" style="background:#A8C8E8"></button>
+                <button class="color-dot" data-filter="hue-rotate(300deg) saturate(1.1) brightness(1.05)" data-image="assets/product-2-3.png" title="Hồng nhạt" style="background:#F0B8C8"></button>
+                <button class="color-dot" data-filter="hue-rotate(100deg) saturate(0.7) brightness(0.95)" data-image="assets/product-2-4.png" title="Xanh lá" style="background:#B8D8C0"></button>
+                <span class="color-label">Chọn màu sắc</span>
+              </div>
+              <button class="btn-product">Xem thêm</button>
+              <div class="product-detail-panel">
+                <div class="detail-card-grid">
+                  <button type="button" class="detail-card detail-card-option active" data-link="https://monbleushoes.vn/sneaker-mon-pastel">
+                    <span>
+                      <span class="detail-card-title">Link 1</span>
+                      <span class="detail-card-subtitle">Đường dẫn sản phẩm</span>
+                    </span>
+                    <span class="detail-card-icon">✓</span>
+                  </button>
+                  <button type="button" class="detail-card detail-card-option" data-link="https://monbleushoes.vn/sneaker-mon-pastel?variant=link2">
+                    <span>
+                      <span class="detail-card-title">Link 2</span>
+                      <span class="detail-card-subtitle">Đường dẫn phụ</span>
+                    </span>
+                    <span class="detail-card-icon">✓</span>
+                  </button>
+                  <a href="https://monbleushoes.vn/sneaker-mon-pastel" class="detail-card detail-card-buy btn btn-primary" target="_blank" rel="noreferrer">Mua ngay</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article class="product-card fade-up delay-2">
+            <div class="product-image-wrap">
+              <img src="assets/product-3.png" alt="Giày Lười Thanh Lịch" class="product-img" />
+              <span class="product-badge badge">Loafer</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <p class="product-name">Giày Lười Thanh Lịch</p>
+                <p class="product-price">550.000đ</p>
+              </div>
+              <div class="color-dots">
+                <button class="color-dot" data-filter="none" data-image="assets/product-3-1.png" title="Tự nhiên" style="background:#E8DDD0"></button>
+                <button class="color-dot" data-filter="hue-rotate(180deg) saturate(0.85)" data-image="assets/product-3-2.png" title="Xanh pastel" style="background:#A8C8E8"></button>
+                <button class="color-dot" data-filter="hue-rotate(300deg) saturate(1.1) brightness(1.05)" data-image="assets/product-3-3.png" title="Hồng nhạt" style="background:#F0B8C8"></button>
+                <button class="color-dot" data-filter="hue-rotate(100deg) saturate(0.7) brightness(0.95)" data-image="assets/product-3-4.png" title="Xanh lá" style="background:#B8D8C0"></button>
+                <span class="color-label">Chọn màu sắc</span>
+              </div>
+              <button class="btn-product">Xem thêm</button>
+              <div class="product-detail-panel">
+                <div class="detail-card-grid">
+                  <button type="button" class="detail-card detail-card-option active" data-link="https://monbleushoes.vn/giay-luoi-thanh-lich">
+                    <span>
+                      <span class="detail-card-title">Link 1</span>
+                      <span class="detail-card-subtitle">Đường dẫn sản phẩm</span>
+                    </span>
+                    <span class="detail-card-icon">✓</span>
+                  </button>
+                  <button type="button" class="detail-card detail-card-option" data-link="https://monbleushoes.vn/giay-luoi-thanh-lich?variant=link2">
+                    <span>
+                      <span class="detail-card-title">Link 2</span>
+                      <span class="detail-card-subtitle">Đường dẫn phụ</span>
+                    </span>
+                    <span class="detail-card-icon">✓</span>
+                  </button>
+                  <a href="https://monbleushoes.vn/giay-luoi-thanh-lich" class="detail-card detail-card-buy btn btn-primary" target="_blank" rel="noreferrer">Mua ngay</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 4 -->
+          <article class="product-card fade-up delay-1">
+            <div class="product-image-wrap">
+              <img src="assets/product-4.png" alt="Dép Đi Biển Thoải Mái" class="product-img" />
+              <span class="product-badge badge">Sandal</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <p class="product-name">Dép Đi Biển Thoải Mái</p>
+                <p class="product-price">250.000đ</p>
+              </div>
+              <div class="color-dots">
+                <button class="color-dot" data-filter="none" data-image="assets/product-4-1.png" title="Tự nhiên" style="background:#E8DDD0"></button>
+                <button class="color-dot" data-filter="hue-rotate(180deg) saturate(0.85)" data-image="assets/product-4-2.png" title="Xanh pastel" style="background:#A8C8E8"></button>
+                <button class="color-dot" data-filter="hue-rotate(300deg) saturate(1.1) brightness(1.05)" data-image="assets/product-4-3.png" title="Hồng nhạt" style="background:#F0B8C8"></button>
+                <button class="color-dot" data-filter="hue-rotate(100deg) saturate(0.7) brightness(0.95)" data-image="assets/product-4-4.png" title="Xanh lá" style="background:#B8D8C0"></button>
+                <span class="color-label">Chọn màu sắc</span>
+              </div>
+              <button class="btn-product">Xem thêm</button>
+              <div class="product-detail-panel">
+                <div class="detail-card-grid">
+                  <button type="button" class="detail-card detail-card-option active" data-link="https://monbleushoes.vn/dep-di-bien-thoai-mai">
+                    <span>
+                      <span class="detail-card-title">Link 1</span>
+                      <span class="detail-card-subtitle">Đường dẫn sản phẩm</span>
+                    </span>
+                    <span class="detail-card-icon">✓</span>
+                  </button>
+                  <button type="button" class="detail-card detail-card-option" data-link="https://monbleushoes.vn/dep-di-bien-thoai-mai?variant=link2">
+                    <span>
+                      <span class="detail-card-title">Link 2</span>
+                      <span class="detail-card-subtitle">Đường dẫn phụ</span>
+                    </span>
+                    <span class="detail-card-icon">✓</span>
+                  </button>
+                  <a href="https://monbleushoes.vn/dep-di-bien-thoai-mai" class="detail-card detail-card-buy btn btn-primary" target="_blank" rel="noreferrer">Mua ngay</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 5 -->
+          <article class="product-card fade-up delay-2">
+            <div class="product-image-wrap">
+              <img src="assets/product-5.png" alt="Sandal Quai Mảnh" class="product-img" />
+              <span class="product-badge badge">Sandal</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <p class="product-name">Sandal Quai Mảnh</p>
+                <p class="product-price">420.000đ</p>
+              </div>
+              <div class="color-dots">
+                <button class="color-dot" data-filter="none" data-image="assets/product-5-1.png" title="Tự nhiên" style="background:#E8DDD0"></button>
+                <button class="color-dot" data-filter="hue-rotate(180deg) saturate(0.85)" data-image="assets/product-5-2.png" title="Xanh pastel" style="background:#A8C8E8"></button>
+                <button class="color-dot" data-filter="hue-rotate(300deg) saturate(1.1) brightness(1.05)" data-image="assets/product-5-3.png" title="Hồng nhạt" style="background:#F0B8C8"></button>
+                <button class="color-dot" data-filter="hue-rotate(100deg) saturate(0.7) brightness(0.95)" data-image="assets/product-5-4.png" title="Xanh lá" style="background:#B8D8C0"></button>
+                <span class="color-label">Chọn màu sắc</span>
+              </div>
+              <button class="btn-product">Xem thêm</button>
+              <div class="product-detail-panel">
+                <div class="detail-card-grid">
+                  <button type="button" class="detail-card detail-card-option active" data-link="https://monbleushoes.vn/sandal-quai-manh">
+                    <span>
+                      <span class="detail-card-title">Link 1</span>
+                      <span class="detail-card-subtitle">Đường dẫn sản phẩm</span>
+                    </span>
+                    <span class="detail-card-icon">✓</span>
+                  </button>
+                  <button type="button" class="detail-card detail-card-option" data-link="https://monbleushoes.vn/sandal-quai-manh?variant=link2">
+                    <span>
+                      <span class="detail-card-title">Link 2</span>
+                      <span class="detail-card-subtitle">Đường dẫn phụ</span>
+                    </span>
+                    <span class="detail-card-icon">✓</span>
+                  </button>
+                  <a href="https://monbleushoes.vn/sandal-quai-manh" class="detail-card detail-card-buy btn btn-primary" target="_blank" rel="noreferrer">Mua ngay</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 6 -->
+          <article class="product-card fade-up delay-3">
+            <div class="product-image-wrap">
+              <img src="assets/product-6.png" alt="Giày Búp Bê Nơ" class="product-img" />
+              <span class="product-badge badge">Casual</span>
+            </div>
+            <div class="product-info">
+              <div>
+                <p class="product-name">Giày Búp Bê Nơ</p>
+                <p class="product-price">380.000đ</p>
+              </div>
+              <div class="color-dots">
+                <button class="color-dot" data-filter="none" data-image="assets/product-6-1.png" title="Tự nhiên" style="background:#E8DDD0"></button>
+                <button class="color-dot" data-filter="hue-rotate(180deg) saturate(0.85)" data-image="assets/product-6-2.png" title="Xanh pastel" style="background:#A8C8E8"></button>
+                <button class="color-dot" data-filter="hue-rotate(300deg) saturate(1.1) brightness(1.05)" data-image="assets/product-6-3.png" title="Hồng nhạt" style="background:#F0B8C8"></button>
+                <button class="color-dot" data-filter="hue-rotate(100deg) saturate(0.7) brightness(0.95)" data-image="assets/product-6-4.png" title="Xanh lá" style="background:#B8D8C0"></button>
+                <span class="color-label">Chọn màu sắc</span>
+              </div>
+              <button class="btn-product">Xem thêm</button>
+              <div class="product-detail-panel">
+                <div class="detail-card-grid">
+                  <button type="button" class="detail-card detail-card-option active" data-link="https://monbleushoes.vn/giay-bup-be-no">
+                    <span>
+                      <span class="detail-card-title">Link 1</span>
+                      <span class="detail-card-subtitle">Đường dẫn sản phẩm</span>
+                    </span>
+                    <span class="detail-card-icon">✓</span>
+                  </button>
+                  <button type="button" class="detail-card detail-card-option" data-link="https://monbleushoes.vn/giay-bup-be-no?variant=link2">
+                    <span>
+                      <span class="detail-card-title">Link 2</span>
+                      <span class="detail-card-subtitle">Đường dẫn phụ</span>
+                    </span>
+                    <span class="detail-card-icon">✓</span>
+                  </button>
+                  <a href="https://monbleushoes.vn/giay-bup-be-no" class="detail-card detail-card-buy btn btn-primary" target="_blank" rel="noreferrer">Mua ngay</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA SECTION ===== -->
+    <section id="cta">
+      <div class="container">
+        <div class="cta-inner">
+          <h2 class="cta-title fade-up">
+            Tìm đôi giày <span class="italic">hoàn hảo</span> của bạn
+          </h2>
+          <p class="cta-subtitle fade-up delay-1">
+            Ghé thăm cửa hàng trực tuyến của chúng tôi hoặc liên hệ để được tư
+            vấn thiết kế phù hợp nhất với phong cách và cỡ chân của bạn.
+          </p>
+          <div class="cta-actions fade-up delay-2">
+            <a href="#products" class="btn btn-primary">Xem tất cả sản phẩm</a>
+            <a href="#contact" class="btn btn-outline">Liên hệ tư vấn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer id="contact">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- Brand -->
+          <div class="footer-brand">
+            <div class="footer-brand-logo">
+              <img src="assets/logo.png" alt="Mon Bleu Logo" class="logo-img" />
+              <span class="footer-logo-text">Mon Bleu.</span>
+            </div>
+            <p class="footer-tagline">
+              Thương hiệu giày Việt Nam. Mang đến sự thoải mái, thanh lịch và
+              nhẹ nhàng trong từng bước chân.
+            </p>
+            <div class="social-links">
+              <!-- Facebook -->
+              <a href="#" class="social-link" aria-label="Facebook">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                  />
+                </svg>
+              </a>
+              <!-- Instagram -->
+              <a href="#" class="social-link" aria-label="Instagram">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                </svg>
+              </a>
+              <!-- TikTok -->
+              <a href="#" class="social-link" aria-label="TikTok">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Explore -->
+          <div class="footer-col">
+            <h4>Khám phá</h4>
+            <ul>
+              <li><a href="#home">Trang chủ</a></li>
+              <li><a href="#about">Về chúng tôi</a></li>
+              <li><a href="#products">Sản phẩm mới</a></li>
+              <li><a href="#">Cẩm nang phối đồ</a></li>
+            </ul>
+          </div>
+
+          <!-- Support -->
+          <div class="footer-col">
+            <h4>Hỗ trợ</h4>
+            <ul>
+              <li><a href="#">Chính sách đổi trả</a></li>
+              <li><a href="#">Hướng dẫn chọn size</a></li>
+              <li><a href="#">Bảo hành & Bảo quản</a></li>
+              <li><a href="#">Câu hỏi thường gặp</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div class="footer-col">
+            <h4>Liên hệ</h4>
+            <ul>
+              <li class="footer-contact-item">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <span>123 Đường Lê Lợi, Phường Bến Thành, Quận 1, TP.HCM</span>
+              </li>
+              <li class="footer-contact-item">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.61 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91A16 16 0 0 0 14 15.91l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                  />
+                </svg>
+                <span>0776490686</span>
+              </li>
+              <li class="footer-contact-item">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                  />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+                <span>laluneshop.276@gmail.com</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="footer-bottom">
+          <p class="footer-copy">
+            © <span id="year"></span> Mon Bleu Shoes. Tất cả quyền được bảo
+            lưu.
+          </p>
+          <div class="footer-legal">
+            <a href="#">Điều khoản dịch vụ</a>
+            <a href="#">Chính sách bảo mật</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
